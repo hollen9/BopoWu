@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "BopoWu",
+      "description": "善解自動預選與本機改選學習 · Offline automatic selection and learning (arm64).",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.google.android.inputmethod.latin": [
+          "18.8.3.1022711984-release-arm64-v8a"
+        ]
+      },
+      "options": []
+    }
+  ]
+}

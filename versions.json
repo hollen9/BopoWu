@@ -1,0 +1,10 @@
+{
+  "gboard": "f6e95c050c363431b0a30c06273a1f28bd3f6ec9",
+  "bopo": "76cd1edcdebc4d9f8e2bcd7149b3ffdf10814103",
+  "host": "Lpki;",
+  "package": "com.google.android.inputmethod.latin",
+  "versions": [
+    "18.8.3.1022711984-release-arm64-v8a"
+  ],
+  "upstream": "5.1.1"
+}
