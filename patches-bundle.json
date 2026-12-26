@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "created_at": "2026-12-25T19:58:22",
+  "version": "1.0.1",
+  "created_at": "2026-12-26T00:17:01",
   "description": "善解注音預選與本機改選學習 · GboardWu 5.1.1 · 18.8.3.1022711984-release-arm64-v8a",
-  "download_url": "https://github.com/hollen9/BopoWu/releases/download/v1.0.0/BopoWu.mpp",
+  "download_url": "https://github.com/hollen9/BopoWu/releases/download/v1.0.1/BopoWu.mpp",
   "page_url": "https://github.com/hollen9/BopoWu",
   "signature_download_url": ""
 }
